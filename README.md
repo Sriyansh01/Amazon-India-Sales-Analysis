@@ -62,7 +62,7 @@ The Excel workbook (`Amazon Sales Data India.xlsx`) is organized into dedicated 
 
 ## 📸 Dashboard Preview
 
-<!-- *Tip: Upload a screenshot of your Excel `DashBoard` sheet to your repo (e.g., inside an `images/` folder) and uncomment the line below.* -->
+<!-- *Tip: Upload a screenshot of your Excel `DashBoard` sheet to your repo (e.g., inside an `images/` folder) and uncomment the line below.*  -->
 
 ![Amazon India Dashboard Preview](images/dashboard_preview.png) 
 
