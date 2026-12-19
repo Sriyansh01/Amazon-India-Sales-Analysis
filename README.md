@@ -39,7 +39,7 @@ The Excel workbook (`Amazon Sales Data India.xlsx`) is organized into dedicated 
    * *Business Question:* How many orders are successfully completed and how many are being lost?
    * *Metrics & Visuals:* Delivered (8,147), Shipped (868), Returned (485), and Cancelled (500) orders, along with Return Rate %, Cancellation Rate %, and Category-wise Returns & Cancellations.
 
-4. **Payment, Fulfillment & Geographic Performance** (`Obj 4 - Payment, Fulfillment & `)
+4. **Payment, Fulfillment & Geographic Performance** (`4. Payment & Geographic Info`)
    * *Business Question:* Which payment methods, fulfillment methods, and states are generating business?
    * *Metrics & Visuals:* Sales & Profit by Payment Method, Sales & Profit by Fulfillment Method, and State-wise Sales, Profit, and Orders across 10 states.
 
